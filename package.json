@@ -1,0 +1,18 @@
+{
+  "name": "stealth-browser-automation",
+  "version": "1.0.0",
+  "description": "Node.js application using Playwright with stealth techniques to avoid robot detection",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "install-browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "keywords": ["playwright", "automation", "stealth", "browser"],
+  "author": "",
+  "license": "MIT"
+}
